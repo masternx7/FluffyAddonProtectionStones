@@ -1,0 +1,4 @@
+prefix: "&8[&6FluffyPS&8]&r "
+no-permission: "{prefix}&cคุณไม่มีสิทธิ์ใช้คำสั่งนี้"
+reload-success: "{prefix}&aโหลดการตั้งค่าใหม่เรียบร้อยแล้ว!"
+command-usage: "{prefix}&eการใช้งาน: /fluffyps [reload]"

@@ -1,0 +1,16 @@
+# FluffyAddonProtectionStones Configuration
+allowed-worlds:
+  - "Home1"
+
+# ใช้ alias จากไฟล์ .toml ของ ProtectionStones
+allowed-aliases:
+  - "10"
+  - "20"
+  - "30"
+  - "50"
+  - "70"
+  - "100"
+  - "200"
+
+# Debug mode
+debug: false

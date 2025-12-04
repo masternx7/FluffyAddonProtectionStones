@@ -1,0 +1,24 @@
+name: FluffyAddonProtectionStones
+version: '${project.version}'
+main: dev.fluffyworld.fluffyAddonProtectionStones.FluffyAddonProtectionStones
+api-version: '1.21'
+authors: [FluffyWorld]
+description: Allow placing ProtectionStones in WorldGuard protected regions
+
+depend:
+  - ProtectionStones
+  - WorldGuard
+
+commands:
+  fluffyps:
+    description: FluffyAddonProtectionStones main command
+    aliases: [fps, faps]
+    usage: /<command> [reload]
+
+permissions:
+  fluffyps.admin:
+    description: Admin permission for FluffyAddonProtectionStones
+    default: op
+  fluffyps.bypass:
+    description: Bypass WorldGuard build restriction for allowed PS aliases
+    default: false
