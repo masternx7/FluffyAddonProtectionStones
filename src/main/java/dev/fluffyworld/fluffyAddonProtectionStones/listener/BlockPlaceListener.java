@@ -112,14 +112,20 @@ public class BlockPlaceListener implements Listener {
                         plugin.getLogger().info("[Debug] Created PS region for " + player.getName() + " at " + block.getLocation());
                     }
                 } else {
-                    block.setType(bypassData.originalMaterial);
+                    block.setType(Material.AIR);
+                    ItemStack psItem = protectBlock.createItem();
+                    player.getInventory().addItem(psItem);
                     
                     if (plugin.getConfigManager().isDebug()) {
-                        plugin.getLogger().info("[Debug] Failed to create PS region for " + player.getName() + ", restored original block");
+                        plugin.getLogger().info("[Debug] Failed to create PS region for " + player.getName() + ", returned item");
                     }
                 }
             } catch (Exception e) {
-                block.setType(bypassData.originalMaterial);
+                block.setType(Material.AIR);
+                
+                ItemStack psItem = protectBlock.createItem();
+                player.getInventory().addItem(psItem);
+                
                 plugin.getLogger().warning("Error creating PS region: " + e.getMessage());
                 if (plugin.getConfigManager().isDebug()) {
                     e.printStackTrace();
